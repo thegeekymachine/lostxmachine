@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOSTXMACHINE | Engineering, Tech & Motion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">LOST<span>X</span>MACHINE</div>
+        <nav>
+            <ul class="nav-links">
+                <li><button class="tab-btn active" data-tab="auto">Automobile R&D</button></li>
+                <li><button class="tab-btn" data-tab="ev">EV Tech</button></li>
+                <li><button class="tab-btn" data-tab="cinema">Cinematics</button></li>
+                <li><button class="tab-btn" data-tab="iot">IoT Projects</button></li>
+                <li><button class="tab-btn" data-tab="blog">Tech Reviews</button></li>
+                <li><button class="tab-btn bonus-tab" data-tab="okwad">OKWAD AI</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="auto" class="tab-content active">
+            <div class="hero">
+                <h1>Automobile Research & Engineering</h1>
+                <p>Advanced CAD modeling, Finite Element Analysis (CAE), Multi-Body Dynamics (MBD), and Vehicle Dynamics optimization.</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <i class="fa-solid fa-cube card-icon"></i>
+                    <h3>CAD / 3D Parametric Modeling</h3>
+                    <p>Precision component design, chassis architecture, and structural optimization using industry-standard tools.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-chart-line card-icon"></i>
+                    <h3>CAE & Stress Analysis</h3>
+                    <p>Structural validation, crashworthiness simulations, thermal mapping, and NVH reduction via FEA methods.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-car card-icon"></i>
+                    <h3>MBD & Vehicle Dynamics</h3>
+                    <p>Suspension kinematics tuning, dynamic load calculation, handling performance analysis, and ride comfort assessment.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="ev" class="tab-content">
+            <div class="hero">
+                <h1>EV & Sustainable Powertrains</h1>
+                <p>Next-generation electric vehicle engineering, high-voltage architecture, and smart battery management.</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <i class="fa-solid fa-battery-full card-icon"></i>
+                    <h3>BMS & Battery Architecture</h3>
+                    <p>Cell pack configuration, state-of-charge (SoC) estimation algorithms, and active thermal management loops.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-bolt card-icon"></i>
+                    <h3>Electric Powertrain Integration</h3>
+                    <p>Motor-inverter matching, gear ratio optimization, dynamic regenerative braking setup, and torque vectoring.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="cinema" class="tab-content">
+            <div class="hero">
+                <h1>Cinematic Motion & Travel</h1>
+                <p>High-octane visual storytelling, dynamic speed ramps, immersive sound design, and travel films inspired by Sam Kolder.</p>
+            </div>
+            <div class="grid">
+                <div class="card visual-card">
+                    <i class="fa-solid fa-film card-icon"></i>
+                    <h3>Hyper-Kinetic Travel Editing</h3>
+                    <p>Seamless match cuts, 3D camera tracking, aerial FPV drone integration, and rich color grading.</p>
+                </div>
+                <div class="card visual-card">
+                    <i class="fa-solid fa-sliders card-icon"></i>
+                    <h3>VFX & Spatial Sound Design</h3>
+                    <p>Custom atmospheric soundscapes, frequency balancing, and visual effects built for immersive displays.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="iot" class="tab-content">
+            <div class="hero">
+                <h1>Electronics & Smart Embedded Systems</h1>
+                <p>Custom PCB design, microcontroller firmware development, and IoT sensor integration.</p>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <i class="fa-solid fa-microchip card-icon"></i>
+                    <h3>Custom PCB Engineering</h3>
+                    <p>Schematic design, surface-mount layout, signal integrity testing, and compact hardware prototyping.</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-wifi card-icon"></i>
+                    <h3>Smart IoT Architectures</h3>
+                    <p>ESP32/Raspberry Pi deployment, MQTT protocol pipelines, cloud telemetry dashboards, and wireless node networks.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="blog" class="tab-content">
+            <div class="hero">
+                <h1>Tech Insights & Deep Dives</h1>
+                <p>In-depth teardowns, hardware benchmarks, and analysis on emerging mobility and automation tech.</p>
+            </div>
+            <div class="blog-list">
+                <article class="blog-card">
+                    <h2>Analyzing Solid-State Battery Commercialization Barriers</h2>
+                    <span class="date">August 2026</span>
+                    <p>A technical review examining electrolyte stability, dendrite prevention, and manufacturing scaling challenges facing EV solid-state cells.</p>
+                </article>
+                <article class="blog-card">
+                    <h2>Edge AI in Embedded Microcontrollers</h2>
+                    <span class="date">July 2026</span>
+                    <p>How tinyML frameworks allow real-time keyword spotting and vision processing directly on low-power IoT microchips.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="okwad" class="tab-content">
+            <div class="hero prototype-hero">
+                <span class="badge">PROTOTYPE V1.0</span>
+                <h1>OKWAD AI Hardware Robot</h1>
+                <p>A physical, voice-enabled autonomous assistant combining onboard natural language processing with interactive environmental awareness.</p>
+            </div>
+            <div class="robot-specs">
+                <div class="card highlight-card">
+                    <i class="fa-solid fa-robot card-icon"></i>
+                    <h3>Conversational Natural AI Core</h3>
+                    <p>Features zero-latency wake-word recognition, local LLM inferencing, dynamic voice synthesis, and contextual memory routines.</p>
+                </div>
+                <div class="card highlight-card">
+                    <i class="fa-solid fa-eye card-icon"></i>
+                    <h3>Environmental Perception</h3>
+                    <p>Equipped with spatial depth sensors and computer vision for face recognition, gesture tracking, and proximity navigation.</p>
+                </div>
+                <div class="card highlight-card">
+                    <i class="fa-solid fa-gears card-icon"></i>
+                    <h3>Modular Smart Hardware</h3>
+                    <p>Custom-printed casing housing an integrated microphone array, tactile display, and multi-protocol IoT hub to control local devices.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LOSTXMACHINE. Built for GitHub Pages.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
